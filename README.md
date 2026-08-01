@@ -1,5 +1,32 @@
 # 💫 About Me:
-I’m a diploma student with a strong interest in Web Development and programming fundamentals. <br>I enjoy turning ideas into simple, responsive websites and continuously improving my problem-solving skills.<br><br>🔧 I have hands-on experience with:<br>• HTML, CSS (responsive & clean UI)<br>• C Programming & Data Structures<br>• Basic JavaScript (used only where needed)<br>• Academic + practical projects (college-focused)<br><br>📚 Currently:<br>• Strengthening my DSA & C concepts<br>• Building a professional portfolio website<br>• Preparing for competitive & technical exams<br><br>🤝 Open to:<br>• Learning from others<br>• Collaborating on beginner-friendly projects<br>• Internship or entry-level opportunities<br><br>⚡ Fun fact:<br>I believe strong fundamentals matter more than fancy frameworks.
+I am a Diploma Graduate in Engineering with a passion for Web Development and Core Computer Science Fundamentals. I specialize in converting creative concepts into clean, responsive, and user-centric web applications while continually sharpening my problem-solving abilities.
+
+I prioritize strong fundamentals over flashy trends—believing that a deep understanding of core programming logic, algorithms, and clean architecture is what makes a great developer.
+
+🧰 Tech Stack & Skills
+Languages: C, JavaScript (ES6+), HTML5, CSS3
+
+Web Development: Responsive UI/UX Design, DOM Manipulation, Semantic Web
+
+Core CS: Data Structures & Algorithms (DSA), Problem Solving
+
+Tools & Workflow: Git, GitHub, VS Code
+
+🎯 What I’m Up To
+🔨 Building: Interactive web applications and refining my portfolio projects
+
+🧠 Strengthening: DSA & C programming patterns for technical evaluations and high-performance coding
+
+🎯 Goal: Transitioning toward a B.Tech Degree & actively pursuing Web Development internships/entry-level roles
+
+🤝 Let’s Connect & Collaborate
+I’m always eager to connect with fellow developers, learn from experienced mentors, and contribute to open-source or team-based projects!
+
+💼 Open to: Web Development opportunities, collaborations, and open-source contributions.
+
+📬 Reach Me: [Your Email / LinkedIn Link Here]
+
+⚡ Core Philosophy: Frameworks come and go, but strong CS fundamentals and clean logic last forever.
 
 
 ## 🌐 Socials:
